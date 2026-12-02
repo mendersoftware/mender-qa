@@ -137,6 +137,10 @@ variables:
       - "false"
     description: |-
       Flag to run the build:acceptance:* and test:acceptance:* jobs
+  MENDER_CLIENT_ACCEPTANCE_TESTING_TAG:
+    value: "master"
+    description: |-
+      Docker tag for the mender-client-acceptance-testing image
   BUILD_QEMUX86_64_UEFI_GRUB:
     value: "true"
     options:
