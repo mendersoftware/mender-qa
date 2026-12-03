@@ -14,7 +14,7 @@
 .template_build_test_acc:
   tags:
     - mender-qa-worker-client-acceptance-tests
-  image: registry.gitlab.com/northern.tech/mender/mender-test-containers/mender-client-acceptance-testing:master
+  image: registry.gitlab.com/northern.tech/mender/mender-test-containers/mender-client-acceptance-testing:${MENDER_CLIENT_ACCEPTANCE_TESTING_TAG}
   except:
     variables:
       - $RUN_ACCEPTANCE_TESTS != "true"
